@@ -1,0 +1,5 @@
+{
+  "appId": "com.dashboard.app",
+  "appName": "Dashboard",
+  "webDir": "dist"
+}
